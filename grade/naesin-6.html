@@ -6,8 +6,8 @@
 <link rel="canonical" href="https://junyeoblee0702.github.io/yaksul-ipsi-guide/grade/naesin-6.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--ink:#16181d;--sub:#4a505c;--mute:#6b7280;--line:#e3e6eb;--bg:#ffffff;--soft:#f5f7fa;
---accent:#1f5fbf;--accent-ink:#ffffff;--warn:#8a4b00;
+:root{--ink:#16181d;--sub:#4a505c;--mute:#6b7280;--line:#e3e6eb;--bg:#F0F4F9;--soft:#EDF2F7;
+--accent:#0056C7;--accent-ink:#ffffff;--brand-edge:#003D8F;--cta:#FFB800;--cta-edge:#D99C00;--card-edge:#DCE3ED;--warn:#8a4b00;
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;
 --f-body:16px;--f-small:14px;--f-h1:30px;--f-h2:21px;--f-h3:17px}
 *{box-sizing:border-box}
@@ -15,9 +15,9 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--f-body)/1.7 Pretendard,"Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--accent)}
 .wrap{max-width:860px;margin:0 auto;padding:0 var(--s4)}
-header.top{border-bottom:1px solid var(--line)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;gap:var(--s4);align-items:center;justify-content:space-between;min-height:56px;flex-wrap:wrap}
-.brand{font-weight:700;color:var(--ink);text-decoration:none}
+.brand{display:flex;align-items:center;gap:var(--s2);font-weight:800;color:var(--accent);text-decoration:none}.brand img{width:32px;height:32px}
 nav.main a{color:var(--sub);text-decoration:none;margin-left:var(--s4);font-size:var(--f-small)}
 nav.main a:hover{color:var(--ink)}
 .crumb{font-size:var(--f-small);color:var(--mute);margin:var(--s5) 0 var(--s2)}
@@ -29,8 +29,8 @@ p,ul,ol{margin:0 0 var(--s4)}
 li{margin-bottom:var(--s1)}
 .lead{font-size:18px;color:var(--sub)}
 .meta{font-size:var(--f-small);color:var(--mute)}
-.note{font-size:var(--f-small);color:var(--sub);background:var(--soft);padding:var(--s3) var(--s4);border-radius:8px}
-.tbl{overflow-x:auto;margin:0 0 var(--s4);-webkit-overflow-scrolling:touch}
+.note{font-size:var(--f-small);color:var(--sub);background:#fff;padding:var(--s3) var(--s4);border-radius:16px}
+.tbl{background:#fff;border-radius:16px;box-shadow:0 3px 0 var(--card-edge);overflow-x:auto;margin:0 0 var(--s4);-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;width:100%;font-size:var(--f-small);font-variant-numeric:tabular-nums}
 th,td{border-bottom:1px solid var(--line);padding:var(--s2) var(--s3);text-align:left;vertical-align:top}
 th{color:var(--sub);font-weight:600;background:var(--soft);white-space:nowrap}
@@ -45,26 +45,30 @@ td::before{content:attr(data-label);color:var(--mute);font-weight:600}td:first-c
 details{margin:0 0 var(--s4);border-bottom:1px solid var(--line);padding-bottom:var(--s2)}
 summary{cursor:pointer;font-weight:600;padding:var(--s2) 0}
 .list{list-style:none;padding:0;margin:0 0 var(--s5)}
-.list li{border-bottom:1px solid var(--line);padding:var(--s3) 0;margin:0}
+.list li{border-bottom:1px solid var(--line);padding:var(--s3) 0;margin:0}.list a{color:var(--ink)}
 .list a{font-weight:600;text-decoration:none}
 .list .meta{display:block}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s2);margin:0 0 var(--s5);padding:0;list-style:none}
-.grid a{display:block;padding:var(--s3) var(--s4);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
-.grid a:hover{border-color:var(--accent)}
+.grid a{display:block;padding:var(--s4);background:#fff;border-radius:16px;box-shadow:0 3px 0 var(--card-edge);text-decoration:none;color:var(--ink);font-weight:700}
+.grid a:hover{box-shadow:0 3px 0 var(--accent)}
 .grid small{display:block;color:var(--mute);font-size:13px}
-.slot{border:1px dashed var(--line);border-radius:8px;padding:var(--s4);margin:var(--s5) 0}
+.slot{background:#fff;border-radius:20px;box-shadow:0 3px 0 var(--card-edge);padding:var(--s5);margin:var(--s6) 0}
 .slot h2{margin-top:0}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:var(--s3) var(--s5);border-radius:8px;text-decoration:none;font-weight:600}
-.btn[aria-disabled=true]{background:#9aa3b2;pointer-events:none}
+.btn{display:inline-block;background:var(--cta);color:var(--ink);padding:var(--s3) var(--s6);border-radius:999px;box-shadow:0 3px 0 var(--cta-edge);text-decoration:none;font-weight:700}
+.btn:hover{transform:translateY(1px);box-shadow:0 2px 0 var(--cta-edge)}
+.btn[aria-disabled=true]{background:#CBD5E1;box-shadow:0 3px 0 #94A3B8;color:#334155;pointer-events:none}
 .tag{display:inline-block;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 var(--s1);margin-left:var(--s1)}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5);margin:var(--s6) 0}
 figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 figcaption{font-size:13px;color:var(--mute);margin-top:var(--s2)}
 @media (max-width:640px){.shots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory}.shots figure{scroll-snap-align:start}}
+.hero{display:flex;align-items:center;gap:var(--s5);background:var(--accent);color:#fff;border-radius:28px;box-shadow:0 6px 0 var(--brand-edge);padding:var(--s6);margin:var(--s5) 0 var(--s7)}
+.hero h1{color:#fff;margin-top:0}.hero .lead{color:#E6EEFA;margin-bottom:var(--s5)}.hero img{width:180px;height:auto;flex:none}
+@media (max-width:640px){.hero{flex-direction:column-reverse;align-items:flex-start;padding:var(--s5)}.hero img{width:120px}}
 footer{border-top:1px solid var(--line);margin-top:var(--s8);padding:var(--s5) 0 var(--s7);font-size:var(--f-small);color:var(--mute)}
 @media (max-width:480px){:root{--f-h1:25px;--f-h2:19px}nav.main a{margin-left:0;margin-right:var(--s3)}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "내신 6등급이면 수도권 대학은 어떤 전형으로 가나요?", "acceptedAnswer": {"@type": "Answer", "text": "같은 대학의 2026학년도 공식 입시결과에서 교과전형 합격자 내신 범위 안에 6등급이 들어가는 곳은 0곳(없음)입니다. 약술형 논술전형은 내신을 적게 보거나 보지 않아 9곳(가천대, 국민대, 동덕여대, 삼육대, 서경대, 수원대, 신한대, 한국기술교육대, 한신대)에서 6등급이 합격자 내신 범위 안이거나 내신을 보지 않습니다. 학생부종합과 정시는 이 사이트에서 다루지 않으니 대학어디가(adiga.kr)에서 확인하세요."}}, {"@type": "Question", "name": "내신 6등급인데 수능최저 없는 논술 대학은?", "acceptedAnswer": {"@type": "Answer", "text": "서경대, 수원대, 신한대, 한국기술교육대, 한신대. 최근 확정된 학년도 모집요강 기준이며 2028학년도 요강에서 다시 확인해야 합니다."}}, {"@type": "Question", "name": "2028학년도 5등급제 내신이면 어떻게 읽나요?", "acceptedAnswer": {"@type": "Answer", "text": "9등급제 6등급은 상위 60~77% 구간으로, 5등급제 3등급, 4등급에 걸칩니다. 공식 환산표는 없습니다."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "처음", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/"}, {"@type": "ListItem", "position": 2, "name": "등급별", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/grade/index.html"}, {"@type": "ListItem", "position": 3, "name": "내신 6등급", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/grade/naesin-6.html"}]}</script></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="../index.html">입시 길찾기</a><nav class="main"><a href="../grade/index.html">등급별</a><a href="../univ/index.html">대학별</a><a href="../guide/index.html">준비 안내</a><a href="../app.html">앱</a><a href="../about.html">출처·원칙</a></nav></div></header>
+<body><header class="top"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/turtle.webp" alt="" width="32" height="32">입시 길찾기</a><nav class="main"><a href="../grade/index.html">등급별</a><a href="../univ/index.html">대학별</a><a href="../guide/index.html">준비 안내</a><a href="../app.html">앱</a><a href="../academy.html">학원용</a><a href="../about.html">출처·원칙</a></nav></div></header>
 <main class="wrap"><p class="crumb"><a href="../index.html">처음</a> › <a href="../grade/index.html">등급별</a> › 내신 6등급</p><h1>내신 6등급으로 갈 수 있는 수도권 대학 전형은?</h1>
 <p class="lead">9등급제 내신 6등급 기준입니다. 같은 대학이라도 교과전형과 논술전형의 합격자 내신은 크게 다릅니다. 내신을 적게 보는 약술형 논술은 6등급에게 현실적인 길이 될 수 있지만, 논술 점수와 수능 최저기준을 넘어야 합니다.</p>
 <p class="note">2028학년도부터 내신이 5등급제입니다. 9등급제 6등급(상위 60~77%)은 5등급제 3등급, 4등급 구간에 걸칩니다. <a href="../guide/naesin-5-grade.html">비율 비교 보기</a></p>

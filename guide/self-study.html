@@ -6,8 +6,8 @@
 <link rel="canonical" href="https://junyeoblee0702.github.io/yaksul-ipsi-guide/guide/self-study.html">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{--ink:#16181d;--sub:#4a505c;--mute:#6b7280;--line:#e3e6eb;--bg:#ffffff;--soft:#f5f7fa;
---accent:#1f5fbf;--accent-ink:#ffffff;--warn:#8a4b00;
+:root{--ink:#16181d;--sub:#4a505c;--mute:#6b7280;--line:#e3e6eb;--bg:#F0F4F9;--soft:#EDF2F7;
+--accent:#0056C7;--accent-ink:#ffffff;--brand-edge:#003D8F;--cta:#FFB800;--cta-edge:#D99C00;--card-edge:#DCE3ED;--warn:#8a4b00;
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;
 --f-body:16px;--f-small:14px;--f-h1:30px;--f-h2:21px;--f-h3:17px}
 *{box-sizing:border-box}
@@ -15,9 +15,9 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--f-body)/1.7 Pretendard,"Pretendard Variable",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word}
 a{color:var(--accent)}
 .wrap{max-width:860px;margin:0 auto;padding:0 var(--s4)}
-header.top{border-bottom:1px solid var(--line)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;gap:var(--s4);align-items:center;justify-content:space-between;min-height:56px;flex-wrap:wrap}
-.brand{font-weight:700;color:var(--ink);text-decoration:none}
+.brand{display:flex;align-items:center;gap:var(--s2);font-weight:800;color:var(--accent);text-decoration:none}.brand img{width:32px;height:32px}
 nav.main a{color:var(--sub);text-decoration:none;margin-left:var(--s4);font-size:var(--f-small)}
 nav.main a:hover{color:var(--ink)}
 .crumb{font-size:var(--f-small);color:var(--mute);margin:var(--s5) 0 var(--s2)}
@@ -29,8 +29,8 @@ p,ul,ol{margin:0 0 var(--s4)}
 li{margin-bottom:var(--s1)}
 .lead{font-size:18px;color:var(--sub)}
 .meta{font-size:var(--f-small);color:var(--mute)}
-.note{font-size:var(--f-small);color:var(--sub);background:var(--soft);padding:var(--s3) var(--s4);border-radius:8px}
-.tbl{overflow-x:auto;margin:0 0 var(--s4);-webkit-overflow-scrolling:touch}
+.note{font-size:var(--f-small);color:var(--sub);background:#fff;padding:var(--s3) var(--s4);border-radius:16px}
+.tbl{background:#fff;border-radius:16px;box-shadow:0 3px 0 var(--card-edge);overflow-x:auto;margin:0 0 var(--s4);-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;width:100%;font-size:var(--f-small);font-variant-numeric:tabular-nums}
 th,td{border-bottom:1px solid var(--line);padding:var(--s2) var(--s3);text-align:left;vertical-align:top}
 th{color:var(--sub);font-weight:600;background:var(--soft);white-space:nowrap}
@@ -45,26 +45,30 @@ td::before{content:attr(data-label);color:var(--mute);font-weight:600}td:first-c
 details{margin:0 0 var(--s4);border-bottom:1px solid var(--line);padding-bottom:var(--s2)}
 summary{cursor:pointer;font-weight:600;padding:var(--s2) 0}
 .list{list-style:none;padding:0;margin:0 0 var(--s5)}
-.list li{border-bottom:1px solid var(--line);padding:var(--s3) 0;margin:0}
+.list li{border-bottom:1px solid var(--line);padding:var(--s3) 0;margin:0}.list a{color:var(--ink)}
 .list a{font-weight:600;text-decoration:none}
 .list .meta{display:block}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s2);margin:0 0 var(--s5);padding:0;list-style:none}
-.grid a{display:block;padding:var(--s3) var(--s4);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
-.grid a:hover{border-color:var(--accent)}
+.grid a{display:block;padding:var(--s4);background:#fff;border-radius:16px;box-shadow:0 3px 0 var(--card-edge);text-decoration:none;color:var(--ink);font-weight:700}
+.grid a:hover{box-shadow:0 3px 0 var(--accent)}
 .grid small{display:block;color:var(--mute);font-size:13px}
-.slot{border:1px dashed var(--line);border-radius:8px;padding:var(--s4);margin:var(--s5) 0}
+.slot{background:#fff;border-radius:20px;box-shadow:0 3px 0 var(--card-edge);padding:var(--s5);margin:var(--s6) 0}
 .slot h2{margin-top:0}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:var(--s3) var(--s5);border-radius:8px;text-decoration:none;font-weight:600}
-.btn[aria-disabled=true]{background:#9aa3b2;pointer-events:none}
+.btn{display:inline-block;background:var(--cta);color:var(--ink);padding:var(--s3) var(--s6);border-radius:999px;box-shadow:0 3px 0 var(--cta-edge);text-decoration:none;font-weight:700}
+.btn:hover{transform:translateY(1px);box-shadow:0 2px 0 var(--cta-edge)}
+.btn[aria-disabled=true]{background:#CBD5E1;box-shadow:0 3px 0 #94A3B8;color:#334155;pointer-events:none}
 .tag{display:inline-block;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:0 var(--s1);margin-left:var(--s1)}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5);margin:var(--s6) 0}
 figure{margin:0}.shots img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
 figcaption{font-size:13px;color:var(--mute);margin-top:var(--s2)}
 @media (max-width:640px){.shots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory}.shots figure{scroll-snap-align:start}}
+.hero{display:flex;align-items:center;gap:var(--s5);background:var(--accent);color:#fff;border-radius:28px;box-shadow:0 6px 0 var(--brand-edge);padding:var(--s6);margin:var(--s5) 0 var(--s7)}
+.hero h1{color:#fff;margin-top:0}.hero .lead{color:#E6EEFA;margin-bottom:var(--s5)}.hero img{width:180px;height:auto;flex:none}
+@media (max-width:640px){.hero{flex-direction:column-reverse;align-items:flex-start;padding:var(--s5)}.hero img{width:120px}}
 footer{border-top:1px solid var(--line);margin-top:var(--s8);padding:var(--s5) 0 var(--s7);font-size:var(--f-small);color:var(--mute)}
 @media (max-width:480px){:root{--f-h1:25px;--f-h2:19px}nav.main a{margin-left:0;margin-right:var(--s3)}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "약술형 논술 독학이 가능한가요?", "acceptedAnswer": {"@type": "Answer", "text": "출제 범위가 교과서와 EBS 수능 연계 교재로 정해져 있고, 대학이 기출·해설과 선행학습 영향평가 보고서를 공개하므로 혼자 준비하는 학생도 많습니다. 다만 서술 답안은 스스로 채점하기 어려우니 채점 기준과 견주는 연습이 필요합니다."}}, {"@type": "Question", "name": "약술형 논술 공부는 언제부터 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출제 범위(국어 문학·독서, 수학Ⅰ·Ⅱ)가 수능 국어·수학과 겹치므로 따로 떼지 말고 수능 공부와 함께 하세요. 대학별 형식 연습은 목표 대학을 정한 뒤 기출로 늘리면 됩니다. 시험 날짜는 그해 모집요강에서 확인하세요."}}, {"@type": "Question", "name": "2028학년도에는 출제 범위가 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "2028학년도 수험생은 새 교육과정으로 배웁니다. 상명대 2028 시행계획은 국어 공통국어1·2, 화법과 언어, 독서와 작문, 문학, 수학 공통수학1·2, 대수, 미적분Ⅰ을 범위로 적었습니다. 다른 대학은 2028 요강에서 확인하세요."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "처음", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/"}, {"@type": "ListItem", "position": 2, "name": "준비 안내", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/guide/index.html"}, {"@type": "ListItem", "position": 3, "name": "약술형 논술 독학, 어떤 순서로 준비하나요?", "item": "https://junyeoblee0702.github.io/yaksul-ipsi-guide/guide/self-study.html"}]}</script></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="../index.html">입시 길찾기</a><nav class="main"><a href="../grade/index.html">등급별</a><a href="../univ/index.html">대학별</a><a href="../guide/index.html">준비 안내</a><a href="../app.html">앱</a><a href="../about.html">출처·원칙</a></nav></div></header>
+<body><header class="top"><div class="wrap"><a class="brand" href="../index.html"><img src="../img/turtle.webp" alt="" width="32" height="32">입시 길찾기</a><nav class="main"><a href="../grade/index.html">등급별</a><a href="../univ/index.html">대학별</a><a href="../guide/index.html">준비 안내</a><a href="../app.html">앱</a><a href="../academy.html">학원용</a><a href="../about.html">출처·원칙</a></nav></div></header>
 <main class="wrap"><p class="crumb"><a href="../index.html">처음</a> › <a href="../guide/index.html">준비 안내</a> › 약술형 논술 독학, 어떤 순서로 준비하나요?</p><h1>약술형 논술 독학, 어떤 순서로 준비하나요?</h1>
 <p class="lead">목표 대학 형식 확인 → 교과서·EBS 범위 다지기 → 기출과 채점 기준 → 시간 재고 모의. 이 순서가 대학이 공개한 자료만으로 할 수 있는 방법입니다.</p>
 <ol>
