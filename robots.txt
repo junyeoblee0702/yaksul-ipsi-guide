@@ -1,0 +1,14 @@
+# ChatGPT 검색·학습, 구글, 빙, 네이버 수집 허용
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://junyeoblee0702.github.io/yaksul-ipsi-guide/sitemap.xml
